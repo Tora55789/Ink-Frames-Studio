@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connexion TikTok — Ink Frames Studio</title><style>
+:root{color-scheme:dark}body{margin:0;background:#0b0b0d;color:#e9e9ee;font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:56px 22px 80px}a{color:#ff4d6d}h1{font-size:30px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 8px}
+.meta{color:#9a9aa6;font-size:14px;margin-bottom:28px}footer{margin-top:48px;color:#77778a;font-size:13px}code{background:#1b1b22;padding:2px 6px;border-radius:4px}
+</style></head><body><main>
+<h1>Connexion TikTok</h1><div class="meta">Tora IFS — Ink Frames Studio</div>
+<p id="msg">Traitement…</p><p>Code d'autorisation : <code id="code">—</code></p>
+<p>Copie ce code dans la fenêtre de Tora IFS sur l'ordinateur du studio, puis ferme cette page.</p>
+<script>
+const p=new URLSearchParams(location.search);const c=p.get('code');const e=p.get('error');
+document.getElementById('code').textContent=c||'—';
+document.getElementById('msg').textContent=c?'Connexion réussie ✅':(e?('Connexion refusée : '+(p.get('error_description')||e)):'Aucun code reçu.');
+</script>
+<footer>© 2026 Ink Frames Studio — <a href="/">ink-bugm.vercel.app</a> · <a href="/cgu.html">Conditions d'utilisation</a> · <a href="/confidentialite.html">Confidentialité</a></footer></main></body></html>
